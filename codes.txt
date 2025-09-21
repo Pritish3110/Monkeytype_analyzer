@@ -1,0 +1,24 @@
+ backend folder
+
+.\venv\Scripts\Activate
+uvicorn app.main:app --reload --port 8000
+
+frontend folder
+
+npm run dev
+
+# Navigate to backend folder
+cd C:\Personal_Files\Syllabus\Projects\typing-model\backend
+
+# Run the training script
+python .\train_model.py `
+    --data-file .\data\typing dataset.csv `
+    --epochs 150 `
+    --batch-size 32 `
+    --sequence-length 15 `
+    --advanced-features `
+    --model-name enhanced_typing_wpm_predictor.h5
+
+frontent error not moving further -- possible actions print the output of npm run dev using verbose
+training not beginning -- find sol
+backend running
